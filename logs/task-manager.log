@@ -1,0 +1,3682 @@
+Oct 24, 2026 12:36:39 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Oct 24, 2026 12:36:39 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Oct 24, 2026 12:36:39 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Oct 24, 2026 12:38:10 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:38:11 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 12:38:26 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Oct 24, 2026 12:38:26 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=4, description=add logging
+Oct 24, 2026 12:38:26 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 12:38:40 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Oct 24, 2026 12:38:40 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=5, description=hello world
+Oct 24, 2026 12:38:41 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 12:45:50 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Oct 24, 2026 12:45:50 AM main.java.ClassTaskManager handleRequest
+WARNING: Invalid task ID in completion request: id=99999&utm_source=chatgpt.com
+java.lang.NumberFormatException: For input string: "99999&utm_source=chatgpt.com"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at main.java.ClassTaskManager.handleRequest(ClassTaskManager.java:82)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:95)
+	at jdk.httpserver/sun.net.httpserver.AuthFilter.doFilter(AuthFilter.java:82)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:98)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Exchange$LinkHandler.handle(ServerImpl.java:851)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:95)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Exchange.run(ServerImpl.java:818)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$DefaultExecutor.execute(ServerImpl.java:201)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Dispatcher.handle(ServerImpl.java:561)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Dispatcher.run(ServerImpl.java:527)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+Oct 24, 2026 12:45:51 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 12:47:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Oct 24, 2026 12:47:23 AM main.java.ClassTaskManager handleRequest
+WARNING: Invalid task ID in completion request: id=420696780085
+java.lang.NumberFormatException: For input string: "420696780085"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at main.java.ClassTaskManager.handleRequest(ClassTaskManager.java:82)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:95)
+	at jdk.httpserver/sun.net.httpserver.AuthFilter.doFilter(AuthFilter.java:82)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:98)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Exchange$LinkHandler.handle(ServerImpl.java:851)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:95)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Exchange.run(ServerImpl.java:818)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$DefaultExecutor.execute(ServerImpl.java:201)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Dispatcher.handle(ServerImpl.java:561)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Dispatcher.run(ServerImpl.java:527)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+Oct 24, 2026 12:47:24 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 12:48:48 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Oct 24, 2026 12:48:48 AM main.java.ClassTaskManager handleRequest
+WARNING: Invalid task ID in completion request: id=hi
+java.lang.NumberFormatException: For input string: "hi"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at main.java.ClassTaskManager.handleRequest(ClassTaskManager.java:82)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:95)
+	at jdk.httpserver/sun.net.httpserver.AuthFilter.doFilter(AuthFilter.java:82)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:98)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Exchange$LinkHandler.handle(ServerImpl.java:851)
+	at jdk.httpserver/com.sun.net.httpserver.Filter$Chain.doFilter(Filter.java:95)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Exchange.run(ServerImpl.java:818)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$DefaultExecutor.execute(ServerImpl.java:201)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Dispatcher.handle(ServerImpl.java:561)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl$Dispatcher.run(ServerImpl.java:527)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+Oct 24, 2026 12:48:48 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 12:52:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 1:06:43 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Oct 24, 2026 1:06:43 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Oct 24, 2026 1:06:43 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Oct 24, 2026 1:06:55 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 1:06:55 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:06:55 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:06:55 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:06:59 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 1:06:59 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:06:59 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:06:59 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:00 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 1:07:00 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:00 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:07:00 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 1:07:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:02 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:07:02 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Oct 24, 2026 1:07:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:07:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Oct 24, 2026 1:07:34 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Oct 24, 2026 1:07:34 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=4, description=hell
+Oct 24, 2026 1:07:34 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Oct 24, 2026 1:07:35 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:07:35 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Oct 24, 2026 1:07:43 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Oct 24, 2026 1:07:43 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=5, description=hello not hell
+Oct 24, 2026 1:07:43 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Oct 24, 2026 1:07:43 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:07:43 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Oct 24, 2026 1:30:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Oct 24, 2026 1:30:01 AM main.java.ClassTaskManager completeTask
+INFO: Task 5 completed: hello not hell
+Oct 24, 2026 1:30:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Oct 24, 2026 1:30:02 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:30:02 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Oct 24, 2026 1:30:30 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Oct 24, 2026 1:30:30 AM main.java.ClassTaskManager completeTask
+WARNING: Completion failed: no task found with ID, sorry 6
+Oct 24, 2026 1:30:30 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Oct 24, 2026 1:30:30 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Oct 24, 2026 1:30:30 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Nov 07, 2026 1:03:30 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 07, 2026 1:03:30 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 07, 2026 1:03:30 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 07, 2026 1:03:43 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 07, 2026 1:03:43 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:03:44 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:03:44 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:08:11 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:08:11 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=4, description=do this assignment
+Nov 07, 2026 1:08:11 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Nov 07, 2026 1:08:12 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:08:12 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Nov 07, 2026 1:08:22 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:08:22 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=5, description=say hello to someone named carl
+Nov 07, 2026 1:08:22 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Nov 07, 2026 1:08:22 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:08:22 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Nov 07, 2026 1:08:39 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:08:39 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=6, description=do the worm
+Nov 07, 2026 1:08:39 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 7 tasks
+Nov 07, 2026 1:08:40 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:08:40 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 7 tasks
+Nov 07, 2026 1:08:55 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:08:55 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=7, description=dance salsa
+Nov 07, 2026 1:08:55 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:08:56 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:08:56 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:09:03 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:09:03 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=8, description=type out this task to be added
+Nov 07, 2026 1:09:03 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 9 tasks
+Nov 07, 2026 1:09:03 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:09:03 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 9 tasks
+Nov 07, 2026 1:09:29 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:09:29 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=9, description=type out this task to be added
+Nov 07, 2026 1:09:29 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:30 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:09:30 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:34 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Nov 07, 2026 1:09:34 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 completed: type out this task to be added
+Nov 07, 2026 1:09:34 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:34 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:09:34 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:46 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Nov 07, 2026 1:09:46 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:09:46 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:46 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:09:46 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:57 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:09:57 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:09:57 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:09:58 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:09:58 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:10:02 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:10:02 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:10:02 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:10:02 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:10:02 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:10:11 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:10:11 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:10:11 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:10:12 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:10:12 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:13:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:13:53 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:13:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:13:54 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:13:54 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:14:33 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:14:33 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:14:33 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:14:34 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:14:34 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:14:39 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:14:39 AM main.java.ClassTaskManager completeTask
+INFO: Task 9 was already completed: type out this task to be added
+Nov 07, 2026 1:14:39 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:14:39 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:14:39 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 10 tasks
+Nov 07, 2026 1:17:01 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 07, 2026 1:17:01 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 07, 2026 1:17:02 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 07, 2026 1:17:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:04 AM main.java.ClassTaskManager completeTask
+WARNING: Completion failed: no task found with ID, sorry 9
+Nov 07, 2026 1:17:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:05 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:05 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:15 AM main.java.ClassTaskManager completeTask
+WARNING: Completion failed: no task found with ID, sorry 9
+Nov 07, 2026 1:17:15 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:16 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:21 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:21 AM main.java.ClassTaskManager completeTask
+WARNING: Completion failed: no task found with ID, sorry 9
+Nov 07, 2026 1:17:21 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:21 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:21 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:27 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:27 AM main.java.ClassTaskManager completeTask
+WARNING: Completion failed: no task found with ID, sorry 9
+Nov 07, 2026 1:17:27 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:27 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:27 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:30 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:30 AM main.java.ClassTaskManager completeTask
+WARNING: Completion failed: no task found with ID, sorry 9
+Nov 07, 2026 1:17:30 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:30 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:30 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Nov 07, 2026 1:17:38 AM main.java.ClassTaskManager completeTask
+INFO: Task 1 completed: Complete and submit this assignment
+Nov 07, 2026 1:17:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:46 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:46 AM main.java.ClassTaskManager completeTask
+INFO: Task 1 was already completed: Complete and submit this assignment
+Nov 07, 2026 1:17:46 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:46 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:46 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:48 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:17:48 AM main.java.ClassTaskManager completeTask
+INFO: Task 1 was already completed: Complete and submit this assignment
+Nov 07, 2026 1:17:48 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:17:48 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:17:48 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:18:04 AM main.java.ClassTaskManager completeTask
+INFO: Task 1 was already completed: Complete and submit this assignment
+Nov 07, 2026 1:18:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:07 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:18:07 AM main.java.ClassTaskManager completeTask
+INFO: Task 1 was already completed: Complete and submit this assignment
+Nov 07, 2026 1:18:07 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:07 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:07 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:14 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 07, 2026 1:18:14 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:15 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 07, 2026 1:18:17 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:18 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:18 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 07, 2026 1:18:24 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:18:24 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=4, description=mrow
+Nov 07, 2026 1:18:24 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Nov 07, 2026 1:18:24 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:24 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Nov 07, 2026 1:18:28 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:18:28 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=5, description=meow
+Nov 07, 2026 1:18:28 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Nov 07, 2026 1:18:36 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:36 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 6 tasks
+Nov 07, 2026 1:18:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:18:38 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=6, description=hehehehehhehehe
+Nov 07, 2026 1:18:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 7 tasks
+Nov 07, 2026 1:18:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 7 tasks
+Nov 07, 2026 1:18:49 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 07, 2026 1:18:49 AM main.java.ClassTaskManager addTask
+INFO: Task added: ID=7, description=watch ZZ Gundam
+Nov 07, 2026 1:18:49 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:18:49 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:18:49 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:26:33 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /complete
+Nov 07, 2026 1:26:33 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 completed: watch ZZ Gundam
+Nov 07, 2026 1:26:33 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:26:34 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:26:34 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:26:47 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:26:47 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:26:47 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:26:47 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:26:47 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:26:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:26:53 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:26:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:26:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:26:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:27:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:27:01 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:27:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:27:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:27:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:27:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:27:17 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:27:17 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:27:17 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:27:17 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:27:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:27:23 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:27:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:27:24 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:27:24 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:18 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:28:18 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:28:18 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:18 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:28:18 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:28 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:28:28 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:28:28 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:28 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:28:28 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:33 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:28:33 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:28:33 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:33 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:28:33 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:28:38 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:28:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:28:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:28:53 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:28:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:28:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:28:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:37:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:37:53 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:37:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:37:54 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:37:54 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:37:57 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:37:57 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:37:57 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:37:57 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:37:57 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:01 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:03 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:03 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:03 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:03 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:03 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:06 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:06 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:06 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:06 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:06 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:10 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:10 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:10 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:10 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:10 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:13 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:13 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:13 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:14 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:14 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:18 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:18 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:18 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:19 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:19 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:23 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:31 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:31 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:31 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:32 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:32 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:35 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:35 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:35 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:35 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:35 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:38 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:38 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:38 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:39 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:39 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:41 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:41 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:41 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:42 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:42 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:44 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:44 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:44 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:44 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:44 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:47 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:47 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:47 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:48 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:48 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:51 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:51 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:51 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:51 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:51 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:55 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:55 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:55 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:55 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:55 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:58 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:38:58 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:38:58 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:38:58 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:38:58 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:39:00 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:39:00 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:39:00 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:39:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:39:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:27 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:27 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:27 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:28 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:28 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:31 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:31 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:31 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:32 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:32 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:35 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:35 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:35 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:36 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:36 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:42 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:42 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:42 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:42 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:42 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:45 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:45 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:45 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:45 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:45 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:49 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:49 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:49 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:50 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:50 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:53 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:54 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:54 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:57 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:57 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:57 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:57 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:41:57 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:41:59 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:41:59 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:41:59 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:00 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:00 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:04 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:04 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:04 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:06 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:06 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:06 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:07 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:07 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:08 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:08 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:08 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:09 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:09 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:10 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:10 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:10 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:11 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:11 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:12 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:12 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:12 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:13 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:13 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:14 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:14 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:14 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:15 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:15 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:16 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:16 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:16 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:16 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:19 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:19 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:19 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:19 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:19 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:21 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:21 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:21 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:21 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:21 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:23 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:25 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:25 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:25 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:25 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:25 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:27 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:27 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:27 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:27 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:27 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:29 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:29 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:29 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:29 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:29 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:31 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /complete
+Nov 07, 2026 1:42:31 AM main.java.ClassTaskManager completeTask
+INFO: Task 7 was already completed: watch ZZ Gundam
+Nov 07, 2026 1:42:31 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 07, 2026 1:42:32 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 07, 2026 1:42:32 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 8 tasks
+Nov 13, 2026 11:18:02 PM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 13, 2026 11:18:02 PM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 13, 2026 11:18:02 PM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 13, 2026 11:18:31 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 13, 2026 11:18:31 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 13, 2026 11:18:32 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 13, 2026 11:18:32 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 13, 2026 11:18:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved POST request for /
+Nov 13, 2026 11:18:47 PM main.java.ClassTaskManager addTask
+INFO: Task added: ID=4, description=mrow
+Nov 13, 2026 11:18:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Nov 13, 2026 11:18:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 13, 2026 11:18:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 5 tasks
+Dec 06, 2026 8:40:35 PM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Dec 06, 2026 8:40:35 PM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Dec 06, 2026 8:40:37 PM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Dec 06, 2026 8:40:37 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 8:40:37 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 8:40:40 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Dec 06, 2026 8:40:40 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:14 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Dec 06, 2026 10:34:15 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:34:47 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:07 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:08 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Dec 06, 2026 10:40:09 PM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks

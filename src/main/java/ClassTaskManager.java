@@ -6,11 +6,37 @@ import java.net.URLDecoder;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
-
+import java.util.logging.FileHandler;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+import java.util.logging.SimpleFormatter;
+import java.util.logging.ConsoleHandler;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;
 
 public class ClassTaskManager {
+	
+	private static final Logger LOGGER = Logger.getLogger(ClassTaskManager.class.getName());
+	
+	private static FileHandler fileHandler;
+	
+	private static void configureLogging() throws IOException {
+		Path logDirectory = Path.of("logs");
+		Files.createDirectories(logDirectory);
+		
+		fileHandler = new FileHandler("logs/task-manager.log", true);
+		
+		fileHandler.setFormatter(new SimpleFormatter());
+		fileHandler.setLevel(Level.ALL);
+		
+		LOGGER.setUseParentHandlers(true);
+		LOGGER.setLevel(Level.FINE);
+		LOGGER.addHandler(fileHandler);
+		
+		LOGGER.info("Logging is configured. Log File is: logs/task-manager.log");
+	}
 	
 	private static List<Task> tasks = new ArrayList<>();
 	static int countTasks() {
@@ -19,6 +45,9 @@ public class ClassTaskManager {
 	private static int nextId = 1;
 
 	public static void main(String[] args) throws IOException {
+		
+		configureLogging();
+		LOGGER.info("Adam's Task Manager app is starting!");
 		
 		tasks.add(new Task(1, "Complete and submit this assignment", false));
 		tasks.add(new Task(2, "Do introduction work", false));
@@ -35,44 +64,69 @@ public class ClassTaskManager {
 		
 		server.start();
 		
-		System.out.println("Your task manager is running at http://localhost:8081");
+		LOGGER.info("Your task manager is running at http://localhost:8081");
 		
 	}
 	private static void handleRequest(HttpExchange exchange) throws IOException {
 		
 		String path = exchange.getRequestURI().getPath();
+		String method = exchange.getRequestMethod();
 		
+		LOGGER.info("Recieved " + method + " request for " + path);
+		
+		try {
 		if (path.equals("/complete")) {
 			String query = exchange.getRequestURI().getQuery();
 			
 			if (query != null && query.startsWith("id=")) {
+				try {
 				int id = Integer.parseInt(query.substring(3));
 				completeTask(id);
+			} catch (NumberFormatException e) {
+				LOGGER.log(Level.WARNING, "Invalid task ID in completion request: " + query, e);
 			}
+		} else {
+			LOGGER.warning("completion request recieved without a valid task ID");
 		}
 		
-		else if (exchange.getRequestMethod().equalsIgnoreCase("POST")) {
+		} else if (exchange.getRequestMethod().equalsIgnoreCase("POST")) {
 			addTask(exchange);
 		}
+		
 		String response = createPage();
 		
 		byte[] responseBytes = response.getBytes(StandardCharsets.UTF_8);
 		
 		exchange.sendResponseHeaders(200, responseBytes.length);
 		
-		OutputStream output = exchange.getResponseBody();
+		try (OutputStream output = exchange.getResponseBody()) {
 		output.write(responseBytes);
-		output.close();
 	}
+	
+	} catch (IOException e) {
+		LOGGER.log(Level.SEVERE, "I/O error while processing request: " + method + " " + path, e);
+		throw e;
+	
+	}catch (RuntimeException e) {
+		LOGGER.log(Level.SEVERE, "Unexpected error while processing request: " + method + " " + path, e);
+		throw e;
+	}}
+
 	private static void completeTask(int id) {
 		for (Task task : tasks) {
 			if (task.getId() == id) {
+				if (task.isCompleted()) {
+					LOGGER.info("Task " + id + " was already completed: " + task.getDescription());
+				} else {
 				task.setCompleted(true);
+				LOGGER.info("Task " + id + " completed: " + task.getDescription());
+				}
 				return;
 			}
 		}
-		
+		LOGGER.warning("Completion failed: no task found with ID, sorry " + id);
 	}
+	
 	private static void addTask(HttpExchange exchange) throws IOException {
 		String formData = new String(exchange.getRequestBody().readAllBytes(), StandardCharsets.UTF_8);
 		
@@ -82,19 +136,26 @@ public class ClassTaskManager {
 			description = description.substring("description=".length());
 		}
 		if (!description.isBlank()) {
-			tasks.add(new Task(nextId++, description, false));
-		}
+			Task task = new Task(nextId++, description, false);
+			tasks.add(task);
+			
+			LOGGER.info("Task added: ID=" + task.getId() + ", description=" + task.getDescription());
+		} else {
+			LOGGER.warning("Task creation rejected: empty description");
 	}
+	}
+	
 	private static String createPage() {
+		LOGGER.fine("Rendering task page with " + tasks.size() + " tasks");
 		StringBuilder html = new StringBuilder();
 		
 		html.append("<!DOCTYPE html>");
 		html.append("<html>");
 		html.append("<head>");
-		html.append("<title>My Task Manager</title>");
+		html.append("<title>My Task Manager Ver. 2.0</title>");
 		html.append("</head>");
 		html.append("<body>");
-		html.append("<h1>Adam's Task Manager</h1>");
+		html.append("<h1>Adam's Task Manager Ver. 2.0</h1>");
 		html.append("<h2>My Tasks for the week</h2>");
 		
 		html.append("<p id='task-counter'>Total tasks: ");

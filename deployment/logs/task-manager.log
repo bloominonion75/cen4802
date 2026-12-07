@@ -1,0 +1,112 @@
+Nov 14, 2026 12:01:44 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 14, 2026 12:01:44 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 14, 2026 12:01:44 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 14, 2026 12:01:45 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:01:45 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:02:06 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:02:06 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:02:08 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:02:08 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:21:10 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 14, 2026 12:21:11 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 14, 2026 12:21:11 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 14, 2026 12:21:11 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:21:11 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:21:33 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:21:33 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:21:34 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:21:34 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:21:37 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:21:37 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:21:37 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:21:37 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:22:40 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:22:40 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:22:40 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:22:40 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:23:07 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 14, 2026 12:23:07 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 14, 2026 12:23:07 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 14, 2026 12:23:07 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:23:07 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:23:52 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:23:52 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:23:53 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:23:53 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:24:20 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:24:20 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:24:21 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:24:21 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:24:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:24:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:24:23 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:24:23 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:24:32 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:24:32 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:24:33 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:24:33 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:25:01 AM main.java.ClassTaskManager configureLogging
+INFO: Logging is configured. Log File is: logs/task-manager.log
+Nov 14, 2026 12:25:01 AM main.java.ClassTaskManager main
+INFO: Adam's Task Manager app is starting!
+Nov 14, 2026 12:25:01 AM main.java.ClassTaskManager main
+INFO: Your task manager is running at http://localhost:8081
+Nov 14, 2026 12:25:01 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:25:01 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:25:30 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /
+Nov 14, 2026 12:25:30 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks
+Nov 14, 2026 12:25:31 AM main.java.ClassTaskManager handleRequest
+INFO: Recieved GET request for /favicon.ico
+Nov 14, 2026 12:25:31 AM main.java.ClassTaskManager createPage
+FINE: Rendering task page with 4 tasks

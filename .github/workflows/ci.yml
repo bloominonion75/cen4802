@@ -33,6 +33,7 @@ jobs:
  	  			if curl -fsS http://localhost:8081/ > /dev/null; then
  	  				echo "Task Manager started successfully."
  	  				exit 0
+ 	  			fi
  	  			sleep 1
  	  		done
  	  		
@@ -40,8 +41,8 @@ jobs:
  	  		cat task-manager.log		
 			exit 1
 			
-	  - name: Run Java performance test
-	  	run: java -cp target/classes main.java.PerformanceTestForApplication 500 10
+	  - name: Run Java perfomance test
+	  	run: java -cp target/classes main.java.PerfomanceTestForApplication 500 10
 	  			
       - name: Upload JAR
         uses: actions/upload-artifact@v4

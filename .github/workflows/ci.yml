@@ -27,21 +27,13 @@ jobs:
  	  - name: Start Task Manager
  	  	run: |
  	  		java -jar target/task-manager-1.0.jar > task-manager.log 2>&1 &
- 	  		echo $! > task-manager.pid
- 	  		
  	  		for i in {1..30}; do
- 	  			if curl -fsS http://localhost:8081/ > /dev/null; then
- 	  				echo "Task Manager started successfully."
- 	  				exit 0
- 	  			fi
+ 	  			curl -fsS http://localhost:8081/ > /dev/null && break
  	  			sleep 1
  	  		done
- 	  		
- 	  		echo "Task Manager failed to start :("
- 	  		cat task-manager.log		
-			exit 1
+ 	  		curl -fsS http://localhost:8081/ > /dev/null
 			
-	  - name: Run Java perfomance test
+	  - name: Run Java performance test
 	  	run: java -cp target/classes main.java.PerfomanceTestForApplication 500 10
 	  			
       - name: Upload JAR
